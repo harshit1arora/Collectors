@@ -4,7 +4,8 @@ on:
   schedule:
     # Odd hours IST. Recheck the same slot 17 minutes later.
     - cron: '30,47 1-23/2 * * *'
-permissions: {}
+permissions:
+  contents: read
 concurrency:
   group: publication
   cancel-in-progress: false
@@ -19,6 +20,10 @@ jobs:
       REPORT_STORAGE: database
       TRIGGER: ${{ github.event_name }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: public
       - name: Check the current report slot
         id: slot
         env:
@@ -78,3 +83,14 @@ jobs:
             git -C site commit -qm 'Refresh public reports'
             git -C site push -q origin HEAD:main
           fi
+
+      - name: Check Render and all seven public downloads
+        if: steps.slot.outputs.collect == 'true'
+        run: |
+          pip install -q requests
+          stamp=$(python -c "import glob,json;print(max(json.load(open(f))['asOfIST'] for f in glob.glob('/tmp/report-data/reports/collection-*.json')))")
+          for attempt in 1 2 3; do
+            python public/verify.py "$stamp" && exit 0
+            sleep 30
+          done
+          exit 1
