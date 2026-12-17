@@ -1,0 +1,238 @@
+[
+  {
+    "company": "Vercel",
+    "feed": "https://www.vercel-status.com/history.atom",
+    "entries": 25,
+    "latest": "Increased Latency and Errors In Singapore (sin1) Region",
+    "source": "https://www.vercel-status.com/incidents/wgsf23nz6xl1"
+  },
+  {
+    "company": "Heroku",
+    "feed": "https://status.heroku.com/feed",
+    "entries": 15,
+    "latest": "Resolved: Heroku Platform Maintenance",
+    "source": "https://status.heroku.com/incidents/2968"
+  },
+  {
+    "company": "Cloudflare",
+    "feed": "https://www.cloudflarestatus.com/history.atom",
+    "entries": 25,
+    "latest": "IAD (Ashburn) on 2027-01-26",
+    "source": "https://www.cloudflarestatus.com/incidents/owtsaao1bc35"
+  },
+  {
+    "company": "Microsoft Azure",
+    "feed": "https://azure.status.microsoft/en-us/status/feed/",
+    "status": "empty"
+  },
+  {
+    "company": "AWS",
+    "feed": "https://status.aws.amazon.com/rss/all.rss",
+    "entries": 38,
+    "latest": "Service disruption: Increased Error Rates",
+    "source": "https://status.aws.amazon.com/"
+  },
+  {
+    "company": "DigitalOcean",
+    "feed": "https://status.digitalocean.com/history.atom",
+    "entries": 25,
+    "latest": "AMS3 Network Connectivity",
+    "source": "https://status.digitalocean.com/incidents/35b72d67n9qw"
+  },
+  {
+    "company": "Netlify",
+    "feed": "https://www.netlifystatus.com/history.atom",
+    "entries": 25,
+    "latest": "Some Agent Runner changes not pushing to Netlify Git",
+    "source": "https://www.netlifystatus.com/incidents/s5c71nrz121q"
+  },
+  {
+    "company": "Google Cloud",
+    "feed": "https://status.cloud.google.com/en/feed.atom",
+    "entries": 1,
+    "latest": "RESOLVED: Multiple services were experiencing issues in the europe-west2 region.",
+    "source": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
+  },
+  {
+    "company": "Contentful",
+    "feed": "https://status.contentful.com/history.atom",
+    "entries": 25,
+    "latest": "File upload issues affecting some customers",
+    "source": "https://www.contentfulstatus.com/incidents/04gkq1mprzzq"
+  },
+  {
+    "company": "Webflow",
+    "feed": "https://status.webflow.com/history.atom",
+    "entries": 25,
+    "latest": "[RESOLVED] Reports of intermittent 500 errors on some hosted sites",
+    "source": "https://status.webflow.com/incidents/9rmc9rds3ckx"
+  },
+  {
+    "company": "Sanity",
+    "feed": "https://status.sanity.io/history.atom",
+    "entries": 25,
+    "latest": "Ongoing attacks on customer's publicly exposed tokens",
+    "source": "https://www.sanity-status.com/incidents/d278pkw8cbmk"
+  },
+  {
+    "company": "Snowflake",
+    "feed": "https://status.snowflake.com/history.atom",
+    "entries": 25,
+    "latest": "INC20000401",
+    "source": "https://status.snowflake.com/incidents/5hnxv3mvwq0f"
+  },
+  {
+    "company": "Elastic",
+    "feed": "https://status.elastic.co/history.atom",
+    "entries": 25,
+    "latest": "Issues with Deployments on Azure",
+    "source": "https://status.elastic.co/incidents/bfcdhxjc8nc8"
+  },
+  {
+    "company": "New Relic",
+    "feed": "https://status.newrelic.com/history.atom",
+    "entries": 25,
+    "latest": "Data and Alerts Irregularities for US Region",
+    "source": "https://status.newrelic.com/incidents/8zyrc7dt8y8s"
+  },
+  {
+    "company": "Asana",
+    "feed": "https://status.asana.com/history.atom",
+    "entries": 25,
+    "latest": "Partial APP and API outage",
+    "source": "https://status.asana.com/incidents/zj6gycl1rsfz"
+  },
+  {
+    "company": "Figma",
+    "feed": "https://status.figma.com/history.atom",
+    "entries": 25,
+    "latest": "Scheduled maintenance \u2014 Figma Weave",
+    "source": "https://status.figma.com/incidents/3l7p3lh0t1t5"
+  },
+  {
+    "company": "Braze",
+    "feed": "https://status.braze.com/history.atom",
+    "entries": 25,
+    "latest": "EU02 SDK and Dashboard Errors",
+    "source": "https://braze.statuspage.io/incidents/l9ysk6frvk2g"
+  },
+  {
+    "company": "Mailgun",
+    "feed": "https://status.mailgun.com/history.atom",
+    "entries": 25,
+    "latest": "Elevated Delivery Times to Yahoo EU",
+    "source": "https://status.mailgun.com/incidents/m6vhsxy2tnp6"
+  },
+  {
+    "company": "Fastly",
+    "feed": "https://fastly.status.page/rss/",
+    "entries": 50,
+    "latest": "Data Center Capacity Expansion for Sao Paulo (GRU) ",
+    "source": "https://www.fastlystatus.com/incident/379054"
+  },
+  {
+    "company": "bunny.net",
+    "feed": "https://status.bunny.net/history.atom",
+    "entries": 25,
+    "latest": "Storage network maintenance in Los Angeles",
+    "source": "https://status.bunny.net/incidents/86dr6cvlxzvr"
+  },
+  {
+    "company": "Cloudinary",
+    "feed": "https://status.cloudinary.com/history.atom",
+    "entries": 25,
+    "latest": "Sign in with SSO affecting some users.",
+    "source": "https://status.cloudinary.com/incidents/p7b65l9nvy8j"
+  },
+  {
+    "company": "Anthropic",
+    "feed": "https://status.anthropic.com/history.atom",
+    "entries": 25,
+    "latest": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+    "source": "https://status.claude.com/incidents/ny2cxjf1b0hr"
+  },
+  {
+    "company": "Twilio",
+    "feed": "https://status.twilio.com/history.atom",
+    "entries": 25,
+    "latest": "TNX-DE1 Interconnect Services - Network Infrastructure Upgrade",
+    "source": "https://status.twilio.com/incidents/ltkmf1rg2wn9"
+  },
+  {
+    "company": "Zoom",
+    "feed": "https://status.zoom.us/history.atom",
+    "entries": 25,
+    "latest": "Scheduled Zoom Software Quarterly Lifecycle Update: February 06, 2027",
+    "source": "https://www.zoomstatus.com/incidents/l5qcg1bm3z2z"
+  },
+  {
+    "company": "Akamai",
+    "feed": "https://www.akamaistatus.com/history.atom",
+    "entries": 25,
+    "latest": "CPS Issues for DV certificates",
+    "source": "https://www.akamaistatus.com/incidents/xnw2thqvw520"
+  },
+  {
+    "company": "Render",
+    "feed": "https://status.render.com/history.atom",
+    "entries": 25,
+    "latest": "Render Maintenance Period",
+    "source": "https://status.render.com/incidents/w4fm9gx684gm"
+  },
+  {
+    "company": "npm",
+    "feed": "https://status.npmjs.org/history.atom",
+    "entries": 25,
+    "latest": "Delays in package publish with provenance",
+    "source": "https://status.npmjs.org/incidents/mt54q6hdbt5g"
+  },
+  {
+    "company": "Expo",
+    "feed": "https://status.expo.dev/history.atom",
+    "entries": 25,
+    "latest": "Cache resize",
+    "source": "https://status.expo.dev/incidents/1fwlh8sfwlq9"
+  },
+  {
+    "company": "Segment",
+    "feed": "https://status.segment.com/history.atom",
+    "entries": 25,
+    "latest": "Delayed Notifications",
+    "source": "https://status.segment.com/incidents/j5v6y5qycthh"
+  },
+  {
+    "company": "Atlassian",
+    "feed": "https://status.atlassian.com/history.atom",
+    "entries": 25,
+    "latest": "MICROSCORE-4348 Micros API outage to upgrade RDSs from db.t4g.large to db.m8g.large",
+    "source": "https://status.atlassian.com/incidents/mt5zzmkk76s2"
+  },
+  {
+    "company": "CircleCI",
+    "feed": "https://status.circleci.com/history.atom",
+    "entries": 25,
+    "latest": "Infrastructure Maintenance on Insights UI and Insights APIs",
+    "source": "https://status.circleci.com/incidents/s5d2x12fkynh"
+  },
+  {
+    "company": "MongoDB",
+    "feed": "https://status.mongodb.com/history.atom",
+    "entries": 25,
+    "latest": "MongoDB Atlas: Clusters in Azure may be unavailable",
+    "source": "https://status.mongodb.com/incidents/n19p01twhchp"
+  },
+  {
+    "company": "Snyk",
+    "feed": "https://status.snyk.io/history.atom",
+    "entries": 25,
+    "latest": "MT-US-01 Service Restart December 16 at 07:30 UTC",
+    "source": "https://status.snyk.io/incidents/ln99ds2z619h"
+  },
+  {
+    "company": "Trigger.dev",
+    "feed": "https://status.trigger.dev/feed",
+    "entries": 243,
+    "latest": "Runs crashed during an 8 minute engine outage",
+    "source": "https://status.trigger.dev/incident/1151859"
+  }
+]
