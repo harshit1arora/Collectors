@@ -1,0 +1,25 @@
+name: Publish public status index
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [collect.py, feeds.json, .github/workflows/index.yml]
+  schedule:
+    - cron: '30 1-23/2 * * *'
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 collect.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update public feed index'
+            git push
+          fi
