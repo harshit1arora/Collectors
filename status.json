@@ -57,8 +57,8 @@
     "company": "Contentful",
     "feed": "https://status.contentful.com/history.atom",
     "entries": 25,
-    "latest": "File upload issues affecting some customers",
-    "source": "https://www.contentfulstatus.com/incidents/04gkq1mprzzq"
+    "latest": "Realtime functionality in Contentful WebApp is stuck in Processing",
+    "source": "https://www.contentfulstatus.com/incidents/jvgv55q6jsbz"
   },
   {
     "company": "Webflow",
@@ -126,7 +126,7 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 50,
+    "entries": 54,
     "latest": "Data Center Capacity Expansion for Sao Paulo (GRU) ",
     "source": "https://www.fastlystatus.com/incident/379054"
   },
