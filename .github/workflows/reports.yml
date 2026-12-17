@@ -1,0 +1,80 @@
+name: Build incident reports
+on:
+  workflow_dispatch:
+  schedule:
+    # Odd hours IST. Recheck the same slot 17 minutes later.
+    - cron: '30,47 1-23/2 * * *'
+permissions: {}
+concurrency:
+  group: publication
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.repository == 'harshit1arora/hyperprobe-collectors'
+    environment: publication
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PROSPECTOR_DATA: /tmp/report-data
+      REPORT_STORAGE: database
+      TRIGGER: ${{ github.event_name }}
+    steps:
+      - name: Check the current report slot
+        id: slot
+        env:
+          KEY: ${{ secrets.APP_DEPLOY_KEY }}
+        run: |
+          umask 077
+          mkdir -p ~/.ssh
+          ssh-keyscan -t ed25519 github.com 2>/dev/null > ~/.ssh/known_hosts
+          ssh-keygen -lf ~/.ssh/known_hosts | grep -F 'SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU'
+          trap 'rm -f "$RUNNER_TEMP/key"' EXIT
+          printf '%s\n' "$KEY" > "$RUNNER_TEMP/key"
+          export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/key"
+          git clone -q --depth 1 --branch main git@github.com:harshit1arora/Hyperprobe-Internal-Tool.git app 2>/dev/null
+          cd app
+          python3 .github/report_due.py >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.slot.outputs.collect == 'true'
+        with:
+          python-version: '3.13'
+      - name: Build incident and outreach reports
+        if: steps.slot.outputs.collect == 'true'
+        working-directory: app
+        run: |
+          pip install --quiet -r backend/requirements.txt
+          mkdir -p "$PROSPECTOR_DATA"
+          gzip -dc snapshot/report.db.gz > "$PROSPECTOR_DATA/prospector.db"
+          timeout 300 python -m backend.outreach_signals > "$RUNNER_TEMP/outreach.log" 2>&1 || echo 'Keeping the last outreach snapshot'
+          python -m backend.daily > "$RUNNER_TEMP/collection.log" 2>&1
+          PUBLICATION_COPY=1 python -m backend.public_snapshot > "$RUNNER_TEMP/sanitize.log" 2>&1
+          gzip -c "$PROSPECTOR_DATA/prospector.db" > snapshot/report.db.gz
+          gzip -t snapshot/report.db.gz
+          python -m backend.static_publish "$RUNNER_TEMP/reports" > "$RUNNER_TEMP/publish.log" 2>&1
+          unzip -tq "$RUNNER_TEMP"/reports/Hyperprobe-Daily-*.xlsx
+          unzip -tq "$RUNNER_TEMP"/reports/Hyperprobe-Weekly-*.xlsx
+      - name: Publish dashboard and public workbooks
+        if: steps.slot.outputs.collect == 'true'
+        env:
+          APP_KEY: ${{ secrets.APP_DEPLOY_KEY }}
+          REPORTS_KEY: ${{ secrets.REPORTS_DEPLOY_KEY }}
+        run: |
+          umask 077
+          trap 'rm -f "$RUNNER_TEMP/key"' EXIT
+          export GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i $RUNNER_TEMP/key"
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          printf '%s\n' "$REPORTS_KEY" > "$RUNNER_TEMP/key"
+          git clone -q --depth 1 --branch main git@github.com:harshit1arora/hyperprobe-reports.git site
+          git -C site rm -q --ignore-unmatch -- 'Hyperprobe-Daily-*.xlsx' 'Hyperprobe-Weekly-*.xlsx'
+          cp "$RUNNER_TEMP"/reports/*.xlsx "$RUNNER_TEMP"/reports/index.html site/
+          git -C site add -- index.html '*.xlsx'
+          printf '%s\n' "$APP_KEY" > "$RUNNER_TEMP/key"
+          git -C app add -f snapshot/report.db.gz snapshot/outreach-signals.json
+          git -C app commit -qm "Publish scheduled incident reports"
+          git -C app push -q origin HEAD:main
+          printf '%s\n' "$REPORTS_KEY" > "$RUNNER_TEMP/key"
+          if ! git -C site diff --cached --quiet; then
+            git -C site commit -qm 'Refresh public reports'
+            git -C site push -q origin HEAD:main
+          fi
