@@ -58,7 +58,7 @@
     "feed": "https://status.contentful.com/history.atom",
     "entries": 25,
     "latest": "Realtime functionality in Contentful WebApp is stuck in Processing",
-    "source": "https://www.contentfulstatus.com/incidents/jvgv55q6jsbz"
+    "source": "https://www.contentfulstatus.com/incidents/r1twwhv72tx9"
   },
   {
     "company": "Webflow",
@@ -85,8 +85,8 @@
     "company": "Elastic",
     "feed": "https://status.elastic.co/history.atom",
     "entries": 25,
-    "latest": "Issues with Deployments on Azure",
-    "source": "https://status.elastic.co/incidents/bfcdhxjc8nc8"
+    "latest": "Azure Snapshot Corruption affecting certain Elasticsearch versions",
+    "source": "https://status.elastic.co/incidents/jth48zp1stsp"
   },
   {
     "company": "New Relic",
