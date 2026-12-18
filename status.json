@@ -148,8 +148,8 @@
     "company": "Anthropic",
     "feed": "https://status.anthropic.com/history.atom",
     "entries": 25,
-    "latest": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
-    "source": "https://status.claude.com/incidents/ny2cxjf1b0hr"
+    "latest": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+    "source": "https://status.claude.com/incidents/2bh29nlrjdcv"
   },
   {
     "company": "Twilio",
@@ -176,8 +176,8 @@
     "company": "Render",
     "feed": "https://status.render.com/history.atom",
     "entries": 25,
-    "latest": "Render Maintenance Period",
-    "source": "https://status.render.com/incidents/w4fm9gx684gm"
+    "latest": "Free services not spinning up and delayed deploys for new free services",
+    "source": "https://status.render.com/incidents/lylmjyylqr15"
   },
   {
     "company": "npm",
