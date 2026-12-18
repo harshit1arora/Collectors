@@ -64,8 +64,8 @@
     "company": "Webflow",
     "feed": "https://status.webflow.com/history.atom",
     "entries": 25,
-    "latest": "[RESOLVED] Reports of intermittent 500 errors on some hosted sites",
-    "source": "https://status.webflow.com/incidents/9rmc9rds3ckx"
+    "latest": "[RESOLVED] Reports of real-time collaboration not working as expected for some customers in the Webflow Canvas",
+    "source": "https://status.webflow.com/incidents/xpxsyynt9djx"
   },
   {
     "company": "Sanity",
@@ -126,7 +126,7 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 52,
+    "entries": 54,
     "latest": "Data Center Capacity Expansion for Sao Paulo (GRU) ",
     "source": "https://www.fastlystatus.com/incident/379054"
   },
