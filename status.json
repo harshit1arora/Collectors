@@ -126,9 +126,9 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 54,
-    "latest": "Data Center Capacity Expansion for Sao Paulo (GRU) ",
-    "source": "https://www.fastlystatus.com/incident/379054"
+    "entries": 51,
+    "latest": "Data Center Capacity Expansion for Munich (MUC) ",
+    "source": "https://www.fastlystatus.com/incident/379071"
   },
   {
     "company": "bunny.net",
