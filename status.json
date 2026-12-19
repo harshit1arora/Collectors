@@ -85,8 +85,8 @@
     "company": "Elastic",
     "feed": "https://status.elastic.co/history.atom",
     "entries": 25,
-    "latest": "Azure Snapshot Corruption affecting certain Elasticsearch versions",
-    "source": "https://status.elastic.co/incidents/jth48zp1stsp"
+    "latest": "Issues with Deployments on Azure",
+    "source": "https://status.elastic.co/incidents/bfcdhxjc8nc8"
   },
   {
     "company": "New Relic",
@@ -169,8 +169,8 @@
     "company": "Akamai",
     "feed": "https://www.akamaistatus.com/history.atom",
     "entries": 25,
-    "latest": "CPS Issues for DV certificates",
-    "source": "https://www.akamaistatus.com/incidents/xnw2thqvw520"
+    "latest": "Issues with Application Load Balancer (ALB) configuration activations",
+    "source": "https://www.akamaistatus.com/incidents/mm700sfvwmhv"
   },
   {
     "company": "Render",
