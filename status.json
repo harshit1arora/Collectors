@@ -176,8 +176,8 @@
     "company": "Render",
     "feed": "https://status.render.com/history.atom",
     "entries": 25,
-    "latest": "Free services not spinning up and delayed deploys for new free services",
-    "source": "https://status.render.com/incidents/lylmjyylqr15"
+    "latest": "Issues affecting service availability in Oregon",
+    "source": "https://status.render.com/incidents/9xjsgy4dns93"
   },
   {
     "company": "npm",
