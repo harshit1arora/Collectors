@@ -148,8 +148,8 @@
     "company": "Anthropic",
     "feed": "https://status.anthropic.com/history.atom",
     "entries": 25,
-    "latest": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-    "source": "https://status.claude.com/incidents/2bh29nlrjdcv"
+    "latest": "Some users unable to sign in with Apple on the Claude iOS app",
+    "source": "https://status.claude.com/incidents/km1ylh66ddcx"
   },
   {
     "company": "Twilio",
