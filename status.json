@@ -169,8 +169,8 @@
     "company": "Akamai",
     "feed": "https://www.akamaistatus.com/history.atom",
     "entries": 25,
-    "latest": "Issues with Application Load Balancer (ALB) configuration activations",
-    "source": "https://www.akamaistatus.com/incidents/mm700sfvwmhv"
+    "latest": "Guardicore Service Update",
+    "source": "https://www.akamaistatus.com/incidents/pzz0wgbr70h6"
   },
   {
     "company": "Render",
