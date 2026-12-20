@@ -3,8 +3,8 @@
     "company": "Vercel",
     "feed": "https://www.vercel-status.com/history.atom",
     "entries": 25,
-    "latest": "Increased Latency and Errors In Singapore (sin1) Region",
-    "source": "https://www.vercel-status.com/incidents/wgsf23nz6xl1"
+    "latest": "Elevated CDN request and function errors",
+    "source": "https://www.vercel-status.com/incidents/lvsvjh9pl9wm"
   },
   {
     "company": "Heroku",
