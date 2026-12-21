@@ -169,8 +169,8 @@
     "company": "Akamai",
     "feed": "https://www.akamaistatus.com/history.atom",
     "entries": 25,
-    "latest": "Guardicore Service Update",
-    "source": "https://www.akamaistatus.com/incidents/pzz0wgbr70h6"
+    "latest": "Edge Delivery Issues",
+    "source": "https://www.akamaistatus.com/incidents/b0yvz1f8lw49"
   },
   {
     "company": "Render",
