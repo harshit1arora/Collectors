@@ -3,8 +3,8 @@
     "company": "Vercel",
     "feed": "https://www.vercel-status.com/history.atom",
     "entries": 25,
-    "latest": "Elevated CDN request and function errors",
-    "source": "https://www.vercel-status.com/incidents/lvsvjh9pl9wm"
+    "latest": "Elevated latency and errors in the Blob API in Washington (iad1)",
+    "source": "https://www.vercel-status.com/incidents/zg1kbyd1497s"
   },
   {
     "company": "Heroku",
@@ -134,15 +134,15 @@
     "company": "bunny.net",
     "feed": "https://status.bunny.net/history.atom",
     "entries": 25,
-    "latest": "Storage network maintenance in Los Angeles",
-    "source": "https://status.bunny.net/incidents/86dr6cvlxzvr"
+    "latest": "Magic Containers and Database degradation in Amsterdam",
+    "source": "https://status.bunny.net/incidents/fkpj9rk757hl"
   },
   {
     "company": "Cloudinary",
     "feed": "https://status.cloudinary.com/history.atom",
     "entries": 25,
-    "latest": "Sign in with SSO affecting some users.",
-    "source": "https://status.cloudinary.com/incidents/p7b65l9nvy8j"
+    "latest": "Assetlink app in Shopify unavailable",
+    "source": "https://status.cloudinary.com/incidents/h313z2ksc05v"
   },
   {
     "company": "Anthropic",
