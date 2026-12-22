@@ -126,9 +126,9 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 51,
-    "latest": "Data Center Capacity Expansion for Munich (MUC) ",
-    "source": "https://www.fastlystatus.com/incident/379071"
+    "entries": 50,
+    "latest": "Data Center Capacity Expansion for Milan (BGY) ",
+    "source": "https://www.fastlystatus.com/incident/379074"
   },
   {
     "company": "bunny.net",
@@ -141,8 +141,8 @@
     "company": "Cloudinary",
     "feed": "https://status.cloudinary.com/history.atom",
     "entries": 25,
-    "latest": "Assetlink app in Shopify unavailable",
-    "source": "https://status.cloudinary.com/incidents/h313z2ksc05v"
+    "latest": "Degraded performance \u2014 Facial Attributes Detection add-on",
+    "source": "https://status.cloudinary.com/incidents/l9bq4rs4s1ww"
   },
   {
     "company": "Anthropic",
@@ -212,7 +212,7 @@
     "feed": "https://status.circleci.com/history.atom",
     "entries": 25,
     "latest": "Infrastructure Maintenance on Insights UI and Insights APIs",
-    "source": "https://status.circleci.com/incidents/s5d2x12fkynh"
+    "source": "https://status.circleci.com/incidents/3slnhm3n3nrs"
   },
   {
     "company": "MongoDB",
