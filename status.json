@@ -127,8 +127,8 @@
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
     "entries": 54,
-    "latest": "Data Center Capacity Expansion for Manila (MNL) ",
-    "source": "https://www.fastlystatus.com/incident/379075"
+    "latest": "Object Storage Maintenance",
+    "source": "https://www.fastlystatus.com/incident/379084"
   },
   {
     "company": "bunny.net",
@@ -225,8 +225,8 @@
     "company": "Snyk",
     "feed": "https://status.snyk.io/history.atom",
     "entries": 25,
-    "latest": "MT-US-01 Service Restart December 16 at 07:30 UTC",
-    "source": "https://status.snyk.io/incidents/ln99ds2z619h"
+    "latest": "Service Outage affecting SNYK-US-02",
+    "source": "https://status.snyk.io/incidents/2zyyfhrv3ztq"
   },
   {
     "company": "Trigger.dev",
