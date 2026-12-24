@@ -225,8 +225,8 @@
     "company": "Snyk",
     "feed": "https://status.snyk.io/history.atom",
     "entries": 25,
-    "latest": "Service Outage affecting SNYK-US-02",
-    "source": "https://status.snyk.io/incidents/2zyyfhrv3ztq"
+    "latest": "Service Outage affecting SNYK-US-01",
+    "source": "https://status.snyk.io/incidents/kdzqy88cd70d"
   },
   {
     "company": "Trigger.dev",
