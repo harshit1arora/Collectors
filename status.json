@@ -70,7 +70,9 @@
   {
     "company": "Sanity",
     "feed": "https://status.sanity.io/history.atom",
-    "status": "TimeoutError"
+    "entries": 25,
+    "latest": "Ongoing attacks on customer's publicly exposed tokens",
+    "source": "https://www.sanity-status.com/incidents/d278pkw8cbmk"
   },
   {
     "company": "Snowflake",
