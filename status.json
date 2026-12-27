@@ -148,8 +148,8 @@
     "company": "Anthropic",
     "feed": "https://status.anthropic.com/history.atom",
     "entries": 25,
-    "latest": "Some users unable to sign in with Apple on the Claude iOS app",
-    "source": "https://status.claude.com/incidents/km1ylh66ddcx"
+    "latest": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+    "source": "https://status.claude.com/incidents/vvbkfxvwkx5m"
   },
   {
     "company": "Twilio",
@@ -190,8 +190,8 @@
     "company": "Expo",
     "feed": "https://status.expo.dev/history.atom",
     "entries": 25,
-    "latest": "Cache resize",
-    "source": "https://status.expo.dev/incidents/1fwlh8sfwlq9"
+    "latest": "Intermittent Android build failures due to errors when downloading dependencies",
+    "source": "https://status.expo.dev/incidents/k35hv4mdnj8r"
   },
   {
     "company": "Segment",
