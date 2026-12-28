@@ -28,8 +28,8 @@
   {
     "company": "AWS",
     "feed": "https://status.aws.amazon.com/rss/all.rss",
-    "entries": 38,
-    "latest": "Service disruption: Increased Error Rates",
+    "entries": 42,
+    "latest": "Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
     "source": "https://status.aws.amazon.com/"
   },
   {
@@ -70,9 +70,7 @@
   {
     "company": "Sanity",
     "feed": "https://status.sanity.io/history.atom",
-    "entries": 25,
-    "latest": "Ongoing attacks on customer's publicly exposed tokens",
-    "source": "https://www.sanity-status.com/incidents/d278pkw8cbmk"
+    "status": "TimeoutError"
   },
   {
     "company": "Snowflake",
@@ -140,9 +138,7 @@
   {
     "company": "Cloudinary",
     "feed": "https://status.cloudinary.com/history.atom",
-    "entries": 25,
-    "latest": "Degraded performance \u2014 Facial Attributes Detection add-on",
-    "source": "https://status.cloudinary.com/incidents/l9bq4rs4s1ww"
+    "status": "TimeoutError"
   },
   {
     "company": "Anthropic",
@@ -218,8 +214,8 @@
     "company": "MongoDB",
     "feed": "https://status.mongodb.com/history.atom",
     "entries": 25,
-    "latest": "MongoDB Atlas: Clusters in Azure may be unavailable",
-    "source": "https://status.mongodb.com/incidents/n19p01twhchp"
+    "latest": "Voyage rerank and AWS endpoint outage",
+    "source": "https://status.mongodb.com/incidents/5h65j8n6hzvq"
   },
   {
     "company": "Snyk",
