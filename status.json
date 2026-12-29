@@ -3,8 +3,8 @@
     "company": "Vercel",
     "feed": "https://www.vercel-status.com/history.atom",
     "entries": 25,
-    "latest": "Elevated latency and errors in the Blob API in Washington (iad1)",
-    "source": "https://www.vercel-status.com/incidents/zg1kbyd1497s"
+    "latest": "Partial delivery failures for external drains",
+    "source": "https://www.vercel-status.com/incidents/h6hy3ccgzzr8"
   },
   {
     "company": "Heroku",
@@ -28,8 +28,8 @@
   {
     "company": "AWS",
     "feed": "https://status.aws.amazon.com/rss/all.rss",
-    "entries": 42,
-    "latest": "Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+    "entries": 38,
+    "latest": "Service disruption: Increased Error Rates",
     "source": "https://status.aws.amazon.com/"
   },
   {
@@ -126,7 +126,7 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 55,
+    "entries": 54,
     "latest": "Object Storage Maintenance",
     "source": "https://www.fastlystatus.com/incident/379084"
   },
