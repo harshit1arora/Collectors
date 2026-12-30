@@ -85,8 +85,8 @@
     "company": "Elastic",
     "feed": "https://status.elastic.co/history.atom",
     "entries": 25,
-    "latest": "Issues with Deployments on Azure",
-    "source": "https://status.elastic.co/incidents/bfcdhxjc8nc8"
+    "latest": "Azure Snapshot Corruption affecting certain Elasticsearch versions",
+    "source": "https://status.elastic.co/incidents/jth48zp1stsp"
   },
   {
     "company": "New Relic",
@@ -169,8 +169,8 @@
     "company": "Akamai",
     "feed": "https://www.akamaistatus.com/history.atom",
     "entries": 25,
-    "latest": "Issues with security configuration activations",
-    "source": "https://www.akamaistatus.com/incidents/5zflypv03v29"
+    "latest": "Edge Delivery issues related to Edge Workers",
+    "source": "https://www.akamaistatus.com/incidents/flyzbt0hwzjd"
   },
   {
     "company": "Render",
