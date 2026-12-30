@@ -126,7 +126,7 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 54,
+    "entries": 55,
     "latest": "Object Storage Maintenance",
     "source": "https://www.fastlystatus.com/incident/379084"
   },
