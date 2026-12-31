@@ -126,7 +126,7 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 54,
+    "entries": 57,
     "latest": "Object Storage Maintenance",
     "source": "https://www.fastlystatus.com/incident/379084"
   },
@@ -148,8 +148,8 @@
     "company": "Anthropic",
     "feed": "https://status.anthropic.com/history.atom",
     "entries": 25,
-    "latest": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
-    "source": "https://status.claude.com/incidents/vvbkfxvwkx5m"
+    "latest": "Some purchases in the Claude iOS app failed or were delayed",
+    "source": "https://status.claude.com/incidents/69zc2j27fhhf"
   },
   {
     "company": "Twilio",
@@ -176,7 +176,7 @@
     "company": "Render",
     "feed": "https://status.render.com/history.atom",
     "entries": 25,
-    "latest": "PostgreSQL PITR and logical backups temporarily disabled in all regions",
+    "latest": "PostgreSQL PITR backups temporarily disabled in all regions",
     "source": "https://status.render.com/incidents/207n1h5khjxw"
   },
   {
