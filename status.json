@@ -134,8 +134,8 @@
     "company": "bunny.net",
     "feed": "https://status.bunny.net/history.atom",
     "entries": 25,
-    "latest": "Magic Containers and Database degradation in Amsterdam",
-    "source": "https://status.bunny.net/incidents/fkpj9rk757hl"
+    "latest": "Degraded performance in New York",
+    "source": "https://status.bunny.net/incidents/z2mxypffcp83"
   },
   {
     "company": "Cloudinary",
