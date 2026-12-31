@@ -126,7 +126,7 @@
   {
     "company": "Fastly",
     "feed": "https://fastly.status.page/rss/",
-    "entries": 55,
+    "entries": 54,
     "latest": "Object Storage Maintenance",
     "source": "https://www.fastlystatus.com/incident/379084"
   },
@@ -176,8 +176,8 @@
     "company": "Render",
     "feed": "https://status.render.com/history.atom",
     "entries": 25,
-    "latest": "Issues affecting service availability in Oregon",
-    "source": "https://status.render.com/incidents/9xjsgy4dns93"
+    "latest": "PostgreSQL PITR and logical backups temporarily disabled in all regions",
+    "source": "https://status.render.com/incidents/207n1h5khjxw"
   },
   {
     "company": "npm",
@@ -225,8 +225,8 @@
     "company": "Snyk",
     "feed": "https://status.snyk.io/history.atom",
     "entries": 25,
-    "latest": "Service Outage affecting SNYK-US-01",
-    "source": "https://status.snyk.io/incidents/kdzqy88cd70d"
+    "latest": "Email-to-Case Temporarily Disabled",
+    "source": "https://status.snyk.io/incidents/q1qs3w80xrbs"
   },
   {
     "company": "Trigger.dev",
