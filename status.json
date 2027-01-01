@@ -85,8 +85,8 @@
     "company": "Elastic",
     "feed": "https://status.elastic.co/history.atom",
     "entries": 25,
-    "latest": "Azure Snapshot Corruption affecting certain Elasticsearch versions",
-    "source": "https://status.elastic.co/incidents/jth48zp1stsp"
+    "latest": "Elastic Cloud console login unavailable",
+    "source": "https://status.elastic.co/incidents/4p7mf3mr17j6"
   },
   {
     "company": "New Relic",
